@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حذف حسابك — أولفانا</title>
+<meta name="description" content="كيفية حذف حسابك وبياناتك في أولفانا، داخل التطبيق أو عبر البريد الإلكتروني. ما الذي يُحذف وما الذي يُحتفظ به، وكم تستغرق العملية.">
+<style>:root{--bg:#FBF9F5;--surface:#FFFFFF;--text:#1A1A1C;--muted:#5F5C57;--accent:#8A6D2F;--line:#E3DDD1;--code:#F3EFE7}
+@media (prefers-color-scheme:dark){:root{--bg:#0E0E10;--surface:#151517;--text:#F2EDE4;--muted:#A9A399;--accent:#C9A961;--line:#2A2A2E;--code:#1C1C20}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.7;-webkit-text-size-adjust:100%}
+.wrap{max-width:46rem;margin:0 auto;padding:2rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1.1rem}
+.brand{font-size:1rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);text-decoration:none}
+.tagline{color:var(--muted);font-size:.82rem;margin-top:.3rem}
+h1{font-size:1.9rem;font-weight:300;letter-spacing:-.02em;line-height:1.25;margin:0 0 .5rem}
+h2{font-size:1.15rem;font-weight:600;margin:2.4rem 0 .7rem}
+h3{font-size:1rem;font-weight:600;margin:1.7rem 0 .5rem;color:var(--muted)}
+.meta{color:var(--muted);font-size:.9rem;margin-bottom:1.75rem}
+p,li{font-size:1rem}
+li{margin:.3rem 0}
+a{color:var(--accent)}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0}
+table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:22rem}
+th,td{text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+code{background:var(--code);padding:.12em .4em;border-radius:3px;font-size:.9em}
+.callout{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);padding:1rem 1.15rem;border-radius:4px;margin:1.5rem 0}
+.callout.warn{border-left-color:#B3261E}
+@media (prefers-color-scheme:dark){.callout.warn{border-left-color:#F2B8B5}}
+.callout p:first-child{margin-top:0}
+.callout p:last-child{margin-bottom:0}
+.langbar{display:flex;gap:.6rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.langbar a{display:inline-block;padding:.35rem .85rem;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:.85rem;color:var(--muted)}
+.langbar a.on{border-color:var(--accent);color:var(--accent)}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-inline-start:2.2rem;margin:.8rem 0}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:.05rem;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--accent);color:var(--bg);font-size:.8rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+.cards{display:grid;gap:1rem;margin:2rem 0}
+.card{display:block;border:1px solid var(--line);border-radius:6px;padding:1.15rem 1.25rem;text-decoration:none;color:var(--text);background:var(--surface)}
+.card strong{display:block;color:var(--accent);font-size:1.02rem;margin-bottom:.2rem}
+.card span{color:var(--muted);font-size:.9rem}
+footer.site{margin-top:3.5rem;padding-top:1.4rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+footer.site address{font-style:normal;margin:.4rem 0}
+@media (max-width:480px){.wrap{padding:1.5rem 1rem 3rem}h1{font-size:1.5rem}h2{font-size:1.08rem}}
+/* Arabic: RTL, taller leading, and never letter-spaced. The Latin OLFANA
+   wordmark keeps its tracking; translated text must not. */
+body{direction:rtl;line-height:1.95;font-family:"SF Arabic","Geeza Pro","Segoe UI",Tahoma,Arial,sans-serif}
+h1,h2,h3,p,li,td,th,.tagline,.meta{letter-spacing:normal}
+th,td{text-align:right}
+.brand{letter-spacing:.2em}
+code{direction:ltr;display:inline-block}
+.steps li::before{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="site">
+  <a class="brand" href="../../">Olfana</a>
+  <div class="tagline">حيث يعيش العطر</div>
+</header>
+
+<nav class="langbar">
+  <a href="../">English</a>
+  <a class="on" href="./" aria-current="page">العربية</a>
+</nav>
+
+<h1>حذف حسابك وبياناتك</h1>
+<p class="meta">تسري على تطبيق أولفانا لنظام أندرويد (<code>com.velanta.olfana</code>) و iOS · آخر تحديث 21 أغسطس 2026</p>
+
+<p>هناك طريقتان لحذف حسابك في أولفانا. وكلتاهما تزيلان حسابك والبيانات المذكورة أدناه نهائيًا. ولست مضطرًا إلى ذكر سبب.</p>
+
+<h2>الخيار 1 — داخل التطبيق</h2>
+<p>هذا أسرع طريق، ويسري مفعوله فورًا.</p>
+<ol class="steps">
+<li>افتح أولفانا وسجّل الدخول.</li>
+<li>اذهب إلى <strong>الإعدادات</strong>.</li>
+<li><strong>مرّر إلى أسفل شاشة الإعدادات تمامًا.</strong></li>
+<li>اضغط <strong>حذف الحساب</strong> — وهو آخر زر في الشاشة، أسفل <em>تسجيل الخروج</em> مباشرةً.</li>
+<li>أكّد الطلب عند ظهور التأكيد.</li>
+</ol>
+
+<div class="callout">
+<p><strong>قد يُطلب منك تسجيل الدخول مجددًا أولًا.</strong> وهذا مقصود. فهو يمنع من يلتقط هاتفًا غير مقفل من إتلاف حسابك.</p>
+</div>
+
+<p>بعدها تُنفَّذ عملية الحذف على خوادمنا، وتكتمل عادةً خلال لحظات. وهي ليست فورية لحظيًا لأنها تجري كسلسلة عمليات — لكنها إن انقطعت استُؤنفت بأمان عند إعادة المحاولة، بدلًا من ترك بياناتك محذوفة نصفيًا.</p>
+
+<h2>الخيار 2 — عبر البريد الإلكتروني</h2>
+<p>استخدم هذا الخيار إن تعذّر عليك الوصول إلى التطبيق — كأن تفقد جهازك، أو لم تعد تستطيع تسجيل الدخول.</p>
+<p>راسلنا على <strong><a href="mailto:olfanasupport@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AD%D8%B0%D9%81%20%D8%AD%D8%B3%D8%A7%D8%A8">olfanasupport@gmail.com</a></strong> من البريد الإلكتروني المسجَّل في حسابك، واذكر:</p>
+<ul>
+<li>عنوان الرسالة <strong>«طلب حذف حساب»</strong>؛</li>
+<li><strong>البريد الإلكتروني</strong> المسجَّل في الحساب؛</li>
+<li><strong>اسم المستخدم</strong> الخاص بك في أولفانا، إن كنت تذكره؛</li>
+<li>وهل سجّلت بـ<strong>البريد وكلمة المرور</strong> أم بـ<strong>تسجيل الدخول بحساب Google</strong>.</li>
+</ul>
+<p>هذا يكفي للتعرّف على الحساب. وسنتحقّق من ملكيتك له قبل حذف أي شيء، وسنراسلك بالتأكيد عند الانتهاء.</p>
+
+<div class="callout warn">
+<p><strong>لا ترسل إلينا كلمة المرور أبدًا.</strong> لن نطلبها منك إطلاقًا، ولا يستطيع أحد في أولفانا قراءتها — فكلمات المرور تتولّاها بالكامل خدمة Google Firebase Authentication ولا تصل إلى أنظمتنا. وإن طلب منك أحد إرسال كلمة مرور أو رمز تحقّق أو بيانات دفع من أجل حذف حسابك، فليس ذلك نحن.</p>
+</div>
+
+<h2>كم تستغرق العملية</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>الطريقة</th><th>مدة المعالجة</th></tr></thead>
+<tbody>
+<tr><td>داخل التطبيق</td><td>فورية. يبدأ الحذف فور تأكيدك ويكتمل عادةً خلال لحظات.</td></tr>
+<tr><td>عبر البريد الإلكتروني</td><td><strong>خلال 30 يومًا</strong> من تحقّقنا من ملكيتك للحساب. وعمليًا تكون أسرع من ذلك بكثير.</td></tr>
+</tbody>
+</table></div>
+
+<h2>ما الذي يُحذف</h2>
+<p>كلتا الطريقتين تزيلان الأشياء نفسها:</p>
+<ul>
+<li><strong>ملفك الشخصي العام</strong> وحجز اسم المستخدم الخاص بك، فيُصبح الاسم متاحًا من جديد؛</li>
+<li><strong>سجلك الخاص</strong>، بما فيه <strong>بريدك الإلكتروني</strong> وتفضيلات الإشعارات والخصوصية؛</li>
+<li><strong>مراجعاتك وتقييماتك ومنشوراتك وتعليقاتك وقوائمك ووصفات الطبقات</strong>؛</li>
+<li><strong>التعليقات التي كتبها أعضاء آخرون على محتواك</strong>، حتى لا يبقى ردّ يشير إلى شيء لم يعد موجودًا؛</li>
+<li><strong>رفّ عطورك ويوميات الاستخدام والإشعارات</strong>؛</li>
+<li><strong>إعجاباتك وعمليات الحفظ والمتابعات — في الاتجاهين</strong>، فلا تظهر بعدها في قوائم متابَعات الأعضاء الآخرين؛</li>
+<li><strong>عمليات الحظر التي أوقعتها</strong> على أعضاء آخرين؛</li>
+<li><strong>بيانات دخولك</strong> (سجلّك في Firebase Authentication).</li>
+</ul>
+
+<div class="callout">
+<p><strong>الحذف نهائي ولا يمكن التراجع عنه.</strong> ولا نستطيع استعادة حساب محذوف أو محتواه أو اسم المستخدم الخاص به. فإن أردت نسخة من أي شيء، فاحفظها قبل الحذف.</p>
+</div>
+
+<h2>ما الذي يُحتفظ به، ولماذا</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>ما يُحتفظ به</th><th>لماذا</th></tr></thead>
+<tbody>
+<tr><td><strong>عمليات الحظر التي أوقعها أعضاء آخرون ضدك</strong></td><td>هذا السجل يخصّهم لا يخصّك. وهو يتضمّن معرّف حسابك فقط دون أي معلومة أخرى عنك.</td></tr>
+<tr><td><strong>البلاغات التي قدّمتها عن محتوى الآخرين</strong></td><td>تُحفظ بعد إزالة المحتوى المبلَّغ عنه، ليبقى نمط الإساءة مرئيًا ولتظل قرارات السلامة قابلة للمراجعة.</td></tr>
+<tr><td><strong>بيانات التحليلات</strong></td><td>تحتفظ بها خدمة Google Analytics for Firebase للمدة المضبوطة لديها. ولا تكون مرتبطة بملفك الشخصي بعد زوال الحساب.</td></tr>
+<tr><td><strong>تقارير الأعطال والتشخيص</strong></td><td>تحتفظ بها خدمة Firebase Crashlytics وفق مدة الاحتفاظ المعتمدة لديها.</td></tr>
+<tr><td><strong>النسخ الاحتياطية لدى المزوّدين</strong></td><td>قد تبقى البيانات المحذوفة مدة قصيرة في النسخ الاحتياطية الاعتيادية لدى مزوّدينا قبل أن يُكتب فوقها في السياق الطبيعي.</td></tr>
+</tbody>
+</table></div>
+
+<h2>حذف المحتوى دون حذف الحساب</h2>
+<p>لست مضطرًا إلى حذف حسابك بالكامل لإزالة شيء واحد. فكل مراجعة أو منشور أو قائمة أو وصفة طبقات أو مدخل في يوميات الاستخدام أو في رفّ العطور يمكن حذفه على حدة داخل التطبيق، ومعظم حقول الملف الشخصي قابلة للتعديل مباشرةً.</p>
+
+<h2>أسئلة</h2>
+<p>راسلنا على <a href="mailto:olfanasupport@gmail.com">olfanasupport@gmail.com</a>. وتفاصيل ما نجمعه ولماذا موجودة في <a href="../../privacy/ar/">سياسة الخصوصية</a> (<a href="../../privacy/" lang="en">English</a>).</p>
+
+<footer class="site">
+  <p><a href="../../privacy/ar/">سياسة الخصوصية</a> · <a href="../">Delete your account (English)</a></p>
+  <address><strong>Velanta (Private) Limited</strong><br>
+  House No. 92, Sitara Valley Phase 3, Faisalabad, Punjab 38000, Pakistan<br>
+  <a href="mailto:olfanasupport@gmail.com">olfanasupport@gmail.com</a></address>
+</footer>
+
+</div>
+</body>
+</html>
