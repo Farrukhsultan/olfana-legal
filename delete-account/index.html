@@ -58,89 +58,28 @@ footer.site address{font-style:normal;margin:.4rem 0}
 </nav>
 
 <h1>Delete your account and data</h1>
-<p class="meta">Applies to Olfana for Android (<code>com.velanta.olfana</code>) and iOS · Last updated 21 August 2026</p>
-
-<p>There are two ways to delete your Olfana account. Both permanently remove your account and the data listed below. You do not need to give a reason.</p>
-
-<h2>Option 1 — In the app</h2>
-<p>This is the fastest route and it takes effect immediately.</p>
-<ol class="steps">
-<li>Open Olfana and sign in.</li>
-<li>Go to <strong>Settings</strong>.</li>
-<li><strong>Scroll to the very bottom of the Settings screen.</strong></li>
-<li>Tap <strong>Delete account</strong> — it is the last button on the screen, directly below <em>Sign out</em>.</li>
-<li>Confirm when prompted.</li>
-</ol>
-
-<div class="callout">
-<p><strong>You may be asked to sign in again first.</strong> This is deliberate. It stops someone who picks up an unlocked phone from destroying your account.</p>
-</div>
-
-<p>Deletion then runs on our servers. It normally completes within moments. It is not instantaneous, because it runs as a sequence of operations — but if it is interrupted, it resumes safely when retried rather than leaving your data half-removed.</p>
-
-<h2>Option 2 — By email</h2>
-<p>Use this if you cannot reach the app — for example you have lost your device, or you can no longer sign in.</p>
-<p>Email <strong><a href="mailto:olfanasupport@gmail.com?subject=Account%20deletion%20request">olfanasupport@gmail.com</a></strong> from the email address registered to your account, and include:</p>
-<ul>
-<li>the subject line <strong>“Account deletion request”</strong>;</li>
-<li>the <strong>email address</strong> registered to the account;</li>
-<li>your Olfana <strong>username</strong>, if you remember it;</li>
-<li>whether you signed up with <strong>email and password</strong> or with <strong>Google Sign-In</strong>.</li>
-</ul>
-<p>That is enough for us to identify the account. We will verify that you control it before deleting anything, and we will email you to confirm when it is done.</p>
-
-<div class="callout warn">
-<p><strong>Never send us your password.</strong> We will never ask for it, and no one at Olfana can read it — passwords are handled entirely by Google Firebase Authentication and never reach our systems. If anyone asks you to email a password, a verification code, or a payment detail in order to delete your account, it is not us.</p>
-</div>
-
-<h2>How long it takes</h2>
-<div class="tablewrap"><table>
-<thead><tr><th>Route</th><th>Processing period</th></tr></thead>
-<tbody>
-<tr><td>In the app</td><td>Immediate. The deletion runs as soon as you confirm and normally completes within moments.</td></tr>
-<tr><td>By email</td><td><strong>Within 30 days</strong> of us verifying that you control the account. In practice it is usually much sooner.</td></tr>
-</tbody>
-</table></div>
-
-<h2>What is deleted</h2>
-<p>Both routes remove the same things:</p>
-<ul>
-<li>your <strong>public profile</strong> and your username reservation, releasing the username;</li>
-<li>your <strong>private record</strong>, including your <strong>email address</strong> and your notification and privacy preferences;</li>
-<li>your <strong>reviews, ratings, posts, comments, lists and layering recipes</strong>;</li>
-<li><strong>comments other members left on your content</strong>, so no reply is left pointing at something that no longer exists;</li>
-<li>your <strong>shelf, wear diary and notifications</strong>;</li>
-<li>your <strong>likes, saves and follows — in both directions</strong>, so you no longer appear in other members’ following lists;</li>
-<li><strong>blocks you placed</strong> on other members;</li>
-<li>your <strong>sign-in credentials</strong> (your Firebase Authentication record).</li>
-</ul>
-
-<div class="callout">
-<p><strong>Deletion is permanent and cannot be undone.</strong> We cannot restore a deleted account, its content, or its username. If you want a copy of anything, save it before you delete.</p>
-</div>
-
-<h2>What is retained, and why</h2>
-<div class="tablewrap"><table>
-<thead><tr><th>Retained</th><th>Why</th></tr></thead>
-<tbody>
-<tr><td><strong>Blocks other members placed against you</strong></td><td>That record belongs to them, not to you. It contains your account identifier and no other information about you.</td></tr>
-<tr><td><strong>Reports you filed about other people’s content</strong></td><td>Kept after the reported content is removed, so that patterns of abuse remain visible and safety decisions can be reviewed.</td></tr>
-<tr><td><strong>Analytics data</strong></td><td>Held by Google Analytics for Firebase for its configured retention period. It is not linked to your profile once the account is gone.</td></tr>
-<tr><td><strong>Crash and diagnostic reports</strong></td><td>Held by Firebase Crashlytics under its standard retention.</td></tr>
-<tr><td><strong>Provider backups</strong></td><td>Deleted data may persist briefly in our providers’ routine backups before being overwritten in the ordinary course.</td></tr>
-</tbody>
-</table></div>
-
-<h2>Deleting content without deleting your account</h2>
-<p>You do not have to delete your whole account to remove something. Individual reviews, posts, lists, layering recipes, wear-diary entries and shelf entries can each be deleted in the app, and most profile fields can be edited directly.</p>
-
-<h2>Questions</h2>
-<p>Email <a href="mailto:olfanasupport@gmail.com">olfanasupport@gmail.com</a>. Full detail on what we collect and why is in our <a href="../privacy/">Privacy Policy</a> (<a href="../privacy/ar/" lang="ar">العربية</a>).</p>
+<p class="meta">Effective date: 14 December 2026</p>
+<p>OLFANA is operated by Velanta (Private) Limited, House No. 92, Sitara Valley Phase 3, Faisalabad, Punjab 38000, Pakistan. OLFANA Support: olfanasupport@gmail.com handles deletion, privacy and general support requests.</p>
+<h2>Request deletion</h2>
+<p>Choose Settings → Delete account, read the warning, enter a reason of up to 500 characters and type DELETE exactly. The reason is validated and not retained as a deletion-request record. The server derives your account from your authenticated session, not a user ID supplied in the request.</p>
+<p>If you cannot use the app, contact OLFANA Support from your registered email. We may ask for proportionate evidence of account ownership but never your password or sign-in tokens. Requests are handled according to applicable legal deadlines and necessary identity verification. Do not send unnecessary sensitive information.</p>
+<h2>Authentication and Apple</h2>
+<p>Email/password and Google-only accounts use the authenticated deletion process without an additional password prompt in this flow. The server checks whether Apple is linked to your account. Where fresh Apple authorization is available, the updated app verifies the same Firebase account and sends a one-use authorization code to our server. The server verifies Apple’s signed response against the linked Apple identity and requests token revocation before accepting deletion. Authorization codes and Apple tokens are not retained or logged; only the verification outcome is recorded with the deletion job. Cancellation stops the request. A failed verification or revocation can be retried using fresh authorization.</p>
+<p>If usable Apple credentials are unavailable, you may still request account deletion, including from older app versions. The server records that manual Apple removal is needed rather than claiming that revocation succeeded. In your Apple Account settings, open Sign in with Apple, select OLFANA and stop using Sign in with Apple for OLFANA. Contact OLFANA Support if you need help. Removing Apple access alone does not delete OLFANA data; signing out or uninstalling does not request deletion either. Updated mandatory-update screens retain account deletion and Support access. On an older screen that does not offer these controls, contact olfanasupport@gmail.com to request deletion after ownership verification.</p>
+<h2>Cleanup and interrupted requests</h2>
+<p>One accepted request starts automatic deletion. Account writes, new upload authorizations and authenticated access to private information are blocked while cleanup is pending. Account access is disabled and sessions are revoked; no application can remotely erase copies already downloaded to a device. Cleanup normally starts after a safety window of about 70 minutes so previously authorized activity can settle. You may close the app and do not need to return or submit another request. Temporary failures are retried automatically within bounded limits. Exceptional failures are flagged for OLFANA Support; the account stays blocked while they are investigated. The waiting period is not a guaranteed completion deadline.</p>
+<p>Updated apps distinguish a pending request from completed deletion. Older apps may show a generic failure or retry message even when the request was recorded and automatic cleanup is proceeding. Contact OLFANA Support if uncertain. A minimal server-only deletion job and completion marker are retained to prevent stale sessions, delayed writes, duplicate jobs and late media uploads from restoring deleted data. These records do not retain your deletion reason or sign-in credentials.</p>
+<p>Account cleanup covers profile/settings, username reservation, member-authored content and related account data, including supported collection, Wear, post, review, comment, list, layering, social and notification records. Member-scoped Cloudinary media is processed before database cleanup; Firebase Authentication is deleted last.</p>
+<p>When media cleanup is configured, the corrected backend stops before account-record cleanup if media removal cannot be confirmed. Uploads already in progress can require additional cleanup; contact Support if media remains available after deletion. Some images or records may already have been removed before an interruption; they may not be recoverable. Automatic retries resume cleanup without your return. A timeout does not prove either full completion or that no deletion occurred. Contact Support if you need confirmation. Do not create another account merely to recover records that have already been deleted.</p>
+<h2>Exceptions and separate actions</h2>
+<p>Transfer or close live Brand Pages you own before account deletion. Page-owned media and catalogue records do not disappear merely because a manager deletes a personal account. Necessary moderation, fraud, legal, commercial and audit evidence, other members&#x27; records and blocks, provider backups, logs and previously copied content may remain under applicable retention arrangements. Legacy orphaned uploads may require investigation. CDN invalidation and device-cache expiry are not instantaneous erasure guarantees.</p>
+<p>Deleting an OLFANA account does not automatically erase previously transmitted third-party analytics or advertising measurement. Contact Support about applicable data rights. Deleting a shared status alone does not delete its original post or Wear history; those have separate controls. Account deletion, once completed, is permanent.</p>
+<p>You may also request access, correction or deletion of specific personal information through OLFANA Support. Applicable law, ownership verification, legitimate retention and other people&#x27;s rights determine the response; we do not promise an automated export or universal partial-deletion feature.</p>
 
 <footer class="site">
   <p><a href="../privacy/">Privacy Policy</a> · <a href="ar/" lang="ar">حذف حسابك (بالعربية)</a></p>
   <address><strong>Velanta (Private) Limited</strong><br>
-  House No. 92, Sitara Valley Phase 3, Sheikhupura, District Sheikhupura, Punjab 39350, Pakistan<br>
+  House No. 92, Sitara Valley Phase 3, Faisalabad, Punjab 38000, Pakistan<br>
   <a href="mailto:olfanasupport@gmail.com">olfanasupport@gmail.com</a></address>
 </footer>
 
